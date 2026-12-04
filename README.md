@@ -1,5 +1,5 @@
 # Clipstral on Runpod
-[![Runpod](https://api.runpod.io/badge/Madiator2011Work/worker-clipstral)](https://console.runpod.io/hub/listing/Madiator2011Work/worker-clipstral)
+[![Runpod](https://api.runpod.io/badge/runpod-workers/worker-clipstral)](https://console.runpod.io/hub/listing/runpod-workers/worker-clipstral)
 
 Search across photos, short videos, and multilingual text with Mistral’s Clipstral. The model turns each input into a 1,024-dimensional embedding so you can rank related items by similarity. [Mistral model card](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)
 
