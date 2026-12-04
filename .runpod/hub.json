@@ -1,0 +1,13 @@
+{
+  "title": "Mistral Multimodal Embed 1B (Clipstral)",
+  "description": "Create normalized 1,024-dimensional embeddings from multilingual text, images, and sampled video frames for retrieval and classification.",
+  "type": "serverless",
+  "category": "embedding",
+  "config": {
+    "runsOn": "GPU",
+    "containerDiskInGb": 30,
+    "gpuCount": 1,
+    "gpuIds": "ADA_24",
+    "allowedCudaVersions": ["13.0", "13.2"]
+  }
+}

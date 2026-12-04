@@ -1,0 +1,317 @@
+{
+  "semantic_checks": {
+    "text_translation_margin": 0.2372,
+    "image_text_margin": 0.1808,
+    "video_text_margin": 0.1323,
+    "invalid_image_failed": true,
+    "text_after_failure_passed": true
+  },
+  "benchmark": {
+    "text_b1": {
+      "requests": 1,
+      "client_p50_ms": 201.936,
+      "embeddings_per_s": 4.952,
+      "worker_instances": [
+        "1406fa211f7040d482323fc18201a689"
+      ],
+      "input_tokens_per_s": 732.905
+    },
+    "text_b8": {
+      "requests": 1,
+      "client_p50_ms": 1178.396,
+      "embeddings_per_s": 6.789,
+      "worker_instances": [
+        "1406fa211f7040d482323fc18201a689"
+      ],
+      "input_tokens_per_s": 945.353
+    },
+    "image_b2": {
+      "requests": 1,
+      "client_p50_ms": 1430.959,
+      "embeddings_per_s": 1.398,
+      "worker_instances": [
+        "1406fa211f7040d482323fc18201a689"
+      ]
+    },
+    "video_16f_b1": {
+      "requests": 1,
+      "client_p50_ms": 2463.653,
+      "embeddings_per_s": 0.406,
+      "worker_instances": [
+        "1406fa211f7040d482323fc18201a689"
+      ]
+    }
+  },
+  "samples": [
+    {
+      "case": "multilingual_text",
+      "job_id": null,
+      "client_ms": 526.784,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 4,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 526.74,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 37
+    },
+    {
+      "case": "image_pair",
+      "job_id": null,
+      "client_ms": 11325.637,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 2,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 11325.596,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "video_embedding",
+      "job_id": null,
+      "client_ms": 452.824,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 452.799,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "recovery_text",
+      "job_id": null,
+      "client_ms": 404.573,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 4,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 404.56,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 37
+    },
+    {
+      "case": "text_b1_warmup",
+      "job_id": null,
+      "client_ms": 237.934,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 237.919,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 148
+    },
+    {
+      "case": "text_b1_warmup",
+      "job_id": null,
+      "client_ms": 212.136,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 212.12,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 148
+    },
+    {
+      "case": "text_b1_warmup",
+      "job_id": null,
+      "client_ms": 221.197,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 221.181,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 148
+    },
+    {
+      "case": "text_b1",
+      "job_id": null,
+      "client_ms": 201.936,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 201.921,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 148
+    },
+    {
+      "case": "text_b8_warmup",
+      "job_id": null,
+      "client_ms": 1219.109,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 8,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1219.093,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 1114
+    },
+    {
+      "case": "text_b8_warmup",
+      "job_id": null,
+      "client_ms": 1206.179,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 8,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1206.163,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 1114
+    },
+    {
+      "case": "text_b8_warmup",
+      "job_id": null,
+      "client_ms": 1200.396,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 8,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1200.38,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 1114
+    },
+    {
+      "case": "text_b8",
+      "job_id": null,
+      "client_ms": 1178.396,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 8,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1178.38,
+      "device": "cpu",
+      "precision": "fp32",
+      "input_tokens": 1114
+    },
+    {
+      "case": "image_b2_warmup",
+      "job_id": null,
+      "client_ms": 1505.95,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 2,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1505.926,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "image_b2_warmup",
+      "job_id": null,
+      "client_ms": 1423.669,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 2,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1423.653,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "image_b2_warmup",
+      "job_id": null,
+      "client_ms": 1435.161,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 2,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1435.148,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "image_b2",
+      "job_id": null,
+      "client_ms": 1430.959,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 2,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 1430.945,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "video_16f_b1_warmup",
+      "job_id": null,
+      "client_ms": 2558.545,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 2558.518,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "video_16f_b1_warmup",
+      "job_id": null,
+      "client_ms": 2556.174,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 2556.15,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "video_16f_b1_warmup",
+      "job_id": null,
+      "client_ms": 2493.746,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 2493.72,
+      "device": "cpu",
+      "precision": "fp32"
+    },
+    {
+      "case": "video_16f_b1",
+      "job_id": null,
+      "client_ms": 2463.653,
+      "queue_delay_ms": null,
+      "execution_ms": null,
+      "embeddings": 1,
+      "worker_instance": "1406fa211f7040d482323fc18201a689",
+      "model_startup_ms": 13946.472,
+      "handler_ms": 2463.635,
+      "device": "cpu",
+      "precision": "fp32"
+    }
+  ]
+}

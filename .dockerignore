@@ -1,0 +1,9 @@
+.git
+.venv
+.env
+.env.*
+model
+**/__pycache__
+*.tar.gz
+*.zip
+benchmark-results*.json

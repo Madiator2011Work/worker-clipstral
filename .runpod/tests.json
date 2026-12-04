@@ -1,0 +1,49 @@
+{
+  "tests": [
+    {
+      "name": "multilingual_text",
+      "input": {
+        "modality": "text",
+        "items": [
+          "A windmill beside a field.",
+          "Een windmolen naast een veld.",
+          "A sailboat on the water.",
+          "A windmill beside a field."
+        ]
+      },
+      "timeout": 180000
+    },
+    {
+      "name": "image_pair",
+      "input": {
+        "modality": "image",
+        "items": [
+          "iVBORw0KGgoAAAANSUhEUgAAAG4AAABgCAIAAABzM9DcAAACNklEQVR42u3cvU0DQRCG4fWIgIyEFgiogoiAnIwGCCwaIKYBywEtINEBEVVYghYgICMkILHO+HS+n/m+Pd7JrLPs9aO5293ZXS+e3j4LMUYEBFBCCSUBJZRQQklACSWUBJRQQgklAeU/orw8+dD+yJwGRM7PEGqmNSDS0kGimdmAaSlfvk6Fd3rj6xqNqe8GV2kmOyZ1O/ma+Y55g6FMTYlj6rgyR1PlmD1En1pT6CiY7UynqXXUTByn0JQ7yubg42o6OCrLGWNpmjiKK0PDNX0c9UW2IZpWjhb1yn6abo4upd9DNQ0djaro3TU9Hb0WJLpo2jrare20azo7Oi6T7dM0dyylLDxPSLT3PIaOvou3LViejqWUI8M2be6vSymbUu7Wj41Lq+Xt9svzh2eyslM04BovucEPiEZW7iYplH0c/TXD80HZQrZ96ffNUHbNx9XytvGU9MzN8Hf8s88x1AznkXl7D+6maTTbaXfcJ0hlqKfj7iX55k0vyu6OzppRnaOtZtTo6KkZPo49OhArzajX0U0zqnZ02KatpNznOGRC7aAZVeejlWbM6ciCVjNm4Lj9ZBBqxvyOfqg0Y5ZHaCSaYeI4ej08XzPmdxRJpZl3xlFSWMxsQNIZR2GBNq0Bod21MsV4SLU3hj98GC0WN+sreSPOXr+Hf8j7xXFhQaLwNyQElFBCWVHfVTelnICshHK+od/WLx9ak5VQQklACSWUUBJQQgklASWUUEJJQAkllASUU8cPOkIs+5QC+ZkAAAAASUVORK5CYII=",
+          "iVBORw0KGgoAAAANSUhEUgAAAHgAAABgCAIAAABZgyFzAAABbklEQVR42u3WsVEDMRAFUFnjJmiCADogoQO6ICQhoAGH9MAMJZC4AxJCGiCiBwJKAJ10+9+PHFna5397Prx+fjcZn44ANGgBDRq0gAYtoEGDFtCgBTRo0AIatIAGDVpAg5bq0HcXX6ApWx2gE+qs0aBr1Xk30HtXtjpA16qzRoOuVWeNBl2rzktDV1K2OuKhi9VZo7Oh69V5ReiSylZHKnTVOmt0JHThOmt0HnTtOq8CXV7Z6kiCTqizRsdAh9R5MnSOstURAB1VZ42uDp1WZ40uDR1Y5wnQmcqttcPV08uW570/XP79S65PHxo9XNnqkDWgk+vcWjuOPuD2/Pz74fH8f9854J5vN/f7bvToAfZyyV5jjPWv1ysN42WYXudNoRcs9ZZX6lUHW+0yvfZ461yjJwyZ+zKcaz3l9B417cRzuz9z9aGjlnXPqdjc37WHPM7Tn55jy16dXoagBTRoAQ0atIAGLaBBgxbQoOPzA7F7T2JIxo1TAAAAAElFTkSuQmCC"
+        ]
+      },
+      "timeout": 180000
+    },
+    {
+      "name": "video_embedding",
+      "input": {
+        "modality": "video",
+        "items": [
+          [
+            "iVBORw0KGgoAAAANSUhEUgAAAG4AAABgCAIAAABzM9DcAAACNklEQVR42u3cvU0DQRCG4fWIgIyEFgiogoiAnIwGCCwaIKYBywEtINEBEVVYghYgICMkILHO+HS+n/m+Pd7JrLPs9aO5293ZXS+e3j4LMUYEBFBCCSUBJZRQQklACSWUBJRQQgklAeU/orw8+dD+yJwGRM7PEGqmNSDS0kGimdmAaSlfvk6Fd3rj6xqNqe8GV2kmOyZ1O/ma+Y55g6FMTYlj6rgyR1PlmD1En1pT6CiY7UynqXXUTByn0JQ7yubg42o6OCrLGWNpmjiKK0PDNX0c9UW2IZpWjhb1yn6abo4upd9DNQ0djaro3TU9Hb0WJLpo2jrare20azo7Oi6T7dM0dyylLDxPSLT3PIaOvou3LViejqWUI8M2be6vSymbUu7Wj41Lq+Xt9svzh2eyslM04BovucEPiEZW7iYplH0c/TXD80HZQrZ96ffNUHbNx9XytvGU9MzN8Hf8s88x1AznkXl7D+6maTTbaXfcJ0hlqKfj7iX55k0vyu6OzppRnaOtZtTo6KkZPo49OhArzajX0U0zqnZ02KatpNznOGRC7aAZVeejlWbM6ciCVjNm4Lj9ZBBqxvyOfqg0Y5ZHaCSaYeI4ej08XzPmdxRJpZl3xlFSWMxsQNIZR2GBNq0Bod21MsV4SLU3hj98GC0WN+sreSPOXr+Hf8j7xXFhQaLwNyQElFBCWVHfVTelnICshHK+od/WLx9ak5VQQklACSWUUBJQQgklASWUUEJJQAkllASUU8cPOkIs+5QC+ZkAAAAASUVORK5CYII=",
+            "iVBORw0KGgoAAAANSUhEUgAAAG4AAABgCAIAAABzM9DcAAACNklEQVR42u3cvU0DQRCG4fWIgIyEFgiogoiAnIwGCCwaIKYBywEtINEBEVVYghYgICMkILHO+HS+n/m+Pd7JrLPs9aO5293ZXS+e3j4LMUYEBFBCCSUBJZRQQklACSWUBJRQQgklAeU/orw8+dD+yJwGRM7PEGqmNSDS0kGimdmAaSlfvk6Fd3rj6xqNqe8GV2kmOyZ1O/ma+Y55g6FMTYlj6rgyR1PlmD1En1pT6CiY7UynqXXUTByn0JQ7yubg42o6OCrLGWNpmjiKK0PDNX0c9UW2IZpWjhb1yn6abo4upd9DNQ0djaro3TU9Hb0WJLpo2jrare20azo7Oi6T7dM0dyylLDxPSLT3PIaOvou3LViejqWUI8M2be6vSymbUu7Wj41Lq+Xt9svzh2eyslM04BovucEPiEZW7iYplH0c/TXD80HZQrZ96ffNUHbNx9XytvGU9MzN8Hf8s88x1AznkXl7D+6maTTbaXfcJ0hlqKfj7iX55k0vyu6OzppRnaOtZtTo6KkZPo49OhArzajX0U0zqnZ02KatpNznOGRC7aAZVeejlWbM6ciCVjNm4Lj9ZBBqxvyOfqg0Y5ZHaCSaYeI4ej08XzPmdxRJpZl3xlFSWMxsQNIZR2GBNq0Bod21MsV4SLU3hj98GC0WN+sreSPOXr+Hf8j7xXFhQaLwNyQElFBCWVHfVTelnICshHK+od/WLx9ak5VQQklACSWUUBJQQgklASWUUEJJQAkllASUU8cPOkIs+5QC+ZkAAAAASUVORK5CYII="
+          ]
+        ]
+      },
+      "timeout": 180000
+    }
+  ],
+  "config": {
+    "gpuTypeId": "NVIDIA GeForce RTX 4090",
+    "gpuCount": 1,
+    "allowedCudaVersions": [
+      "13.0",
+      "13.2"
+    ]
+  }
+}

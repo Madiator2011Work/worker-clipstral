@@ -1,0 +1,6 @@
+.venv/
+.env
+.env.*
+model/
+__pycache__/
+benchmark-results*.json
